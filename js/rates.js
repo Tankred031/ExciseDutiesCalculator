@@ -64,7 +64,7 @@ const RATES = {
     // DUHAN -----------------------------------------------------------
     tobacco: {
         trosarina: {
-            nepreradjeniDuhan: 56,          // € / 100 kg
+            // 2401 neprerađeni duhan: bez trošarine, samo carina (vidi carina.2401)
 
             cigareteSpecificna: 53.10,      // € / 1000 kom
             cigareteProporcionalna: 0.34,   // 34 % MPC
@@ -76,7 +76,7 @@ const RATES = {
             grijani: 211.30,                // € / kg
             etekucina: 0.25                 // € / ml
         },
-        // Carina: "postotak" = % vrijednosti robe, "po100kg" = € / 100 kg
+        // Carina: "postotak" = % vrijednosti robe, "po100kg" = € / 100 kg neto težine
         carina: {
             "2401": { nacin: "po100kg", stopa: 56 },
             "240220": { nacin: "postotak", stopa: 57.60 },
