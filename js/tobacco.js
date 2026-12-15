@@ -56,7 +56,7 @@ function izracunajTrosarinu(vrsta, kolicina, mpc, komadaPoPaketicu) {
 
     if (vrsta === "2401") {
         // Neprerađeni duhan: bez trošarine, obračunava se samo carina (€/100 kg)
-        napomene.push("Za neprerađeni duhan (2401) nema trošarine; obračunava se carina po težini, a PDV na vrijednost robe uvećanu za carinu.");
+        napomene.push("Za neprerađeni duhan (240120) nema trošarine; obračunava se carina po težini, a PDV na vrijednost robe uvećanu za carinu.");
     }
 
     else if (vrsta === CIGARETE) {
